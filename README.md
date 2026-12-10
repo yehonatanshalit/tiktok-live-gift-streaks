@@ -1,10 +1,10 @@
 # tiktok-live-gift-streaks
 
-[![npm](https://img.shields.io/npm/v/tiktok-live-gift-streaks)](https://www.npmjs.com/package/tiktok-live-gift-streaks) [![CI](https://github.com/yeonatan1232/tiktok-live-gift-streaks/actions/workflows/ci.yml/badge.svg)](https://github.com/yeonatan1232/tiktok-live-gift-streaks/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/tiktok-live-gift-streaks)](https://www.npmjs.com/package/tiktok-live-gift-streaks) [![CI](https://github.com/yehonatanshalit/tiktok-live-gift-streaks/actions/workflows/ci.yml/badge.svg)](https://github.com/yehonatanshalit/tiktok-live-gift-streaks/actions/workflows/ci.yml)
 
 Count TikTok LIVE gift streaks **in real time**. For every gift event you get exactly how many gifts it **adds**, with no double counting and no waiting for the streak to end.
 
-For Python (TikTokLive), see [tiktoklive-gift-streaks](https://github.com/yeonatan1232/tiktoklive-gift-streaks).
+For Python (TikTokLive), see [tiktoklive-gift-streaks](https://github.com/yehonatanshalit/tiktoklive-gift-streaks).
 
 Zero dependencies. Works with the events of [tiktok-live-connector](https://github.com/zerodytrash/TikTok-Live-Connector) and with plain objects of the same shape.
 
@@ -86,7 +86,7 @@ It reads the field names of current tiktok-live-connector versions (flat `giftTy
 
 ## Where it comes from
 
-This is the gift counting from [WANTED LIVE](https://github.com/yeonatan1232/wanted-live), an interactive TikTok LIVE overlay, extracted so other overlays and bots can use it.
+This is the gift counting from [WANTED LIVE](https://github.com/yehonatanshalit/wanted-live), an interactive TikTok LIVE overlay, extracted so other overlays and bots can use it.
 
 ## License
 
