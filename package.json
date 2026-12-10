@@ -1,0 +1,24 @@
+{
+  "name": "tiktok-live-gift-streaks",
+  "version": "0.1.0",
+  "description": "Count TikTok LIVE gift streaks in real time: what each gift event adds, without double counting or waiting for the streak to end",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["tiktok", "tiktok-live", "tiktok-live-connector", "gifts", "streak", "livestream", "overlay"],
+  "license": "MIT",
+  "author": "yeonatan1232",
+  "repository": { "type": "git", "url": "git+https://github.com/yeonatan1232/tiktok-live-gift-streaks.git" },
+  "bugs": "https://github.com/yeonatan1232/tiktok-live-gift-streaks/issues",
+  "homepage": "https://github.com/yeonatan1232/tiktok-live-gift-streaks#readme",
+  "engines": { "node": ">=18" }
+}
