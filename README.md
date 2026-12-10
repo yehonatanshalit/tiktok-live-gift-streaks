@@ -1,6 +1,6 @@
 # tiktok-live-gift-streaks
 
-[![CI](https://github.com/yeonatan1232/tiktok-live-gift-streaks/actions/workflows/ci.yml/badge.svg)](https://github.com/yeonatan1232/tiktok-live-gift-streaks/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/tiktok-live-gift-streaks)](https://www.npmjs.com/package/tiktok-live-gift-streaks) [![CI](https://github.com/yeonatan1232/tiktok-live-gift-streaks/actions/workflows/ci.yml/badge.svg)](https://github.com/yeonatan1232/tiktok-live-gift-streaks/actions/workflows/ci.yml)
 
 Count TikTok LIVE gift streaks **in real time**. For every gift event you get exactly how many gifts it **adds**, with no double counting and no waiting for the streak to end.
 
