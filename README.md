@@ -4,6 +4,8 @@
 
 Count TikTok LIVE gift streaks **in real time**. For every gift event you get exactly how many gifts it **adds**, with no double counting and no waiting for the streak to end.
 
+For Python (TikTokLive), see [tiktoklive-gift-streaks](https://github.com/yeonatan1232/tiktoklive-gift-streaks).
+
 Zero dependencies. Works with the events of [tiktok-live-connector](https://github.com/zerodytrash/TikTok-Live-Connector) and with plain objects of the same shape.
 
 ## The problem
